@@ -1,0 +1,15 @@
+# ========================
+# Coptic Presenter 2.0 Requirements
+# ========================
+
+django==5.1.7
+python-pptx==1.0.2
+customtkinter==5.2.2
+pillow==11.1.0
+arabic-reshaper==3.0.1
+python-bidi==0.6.0
+django-admin-sortable2==2.5.2
+pygame==2.6.1
+
+# للـ macOS (مفيدة بعد إعادة تثبيت Python)
+tk==0.1.0

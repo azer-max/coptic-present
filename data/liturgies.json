@@ -1,0 +1,36 @@
+{
+  "القداس الإلهي": [
+    {
+      "title_ar": "مقدمة القداس",
+      "text_ar": "باسم الآب والابن والروح القدس، إله واحد، آمين.",
+      "text_coptic": "Ϧⲉⲛ ⲫⲣⲁⲛ ⲙ̀ⲫⲓⲱⲧ",
+      "text_en": "In the name of the Father, the Son, and the Holy Spirit, one God. Amen."
+    },
+    {
+      "title_ar": "مزمور القياصرة",
+      "text_ar": "قدوس الله، قدوس القوي، قدوس الحي الذي لا يموت.",
+      "text_coptic": "Ⲁⲅⲓⲟⲥ ⲟ ⲑⲉⲟⲥ",
+      "text_en": "Holy God, Holy Mighty, Holy Immortal."
+    },
+    {
+      "title_ar": "صلاة الشكر",
+      "text_ar": "نشكرك يا رب على كل شيء.",
+      "text_coptic": "",
+      "text_en": "We thank You, O Lord, for everything."
+    }
+  ],
+  "صلاة الأجبية": [
+    {
+      "title_ar": "باكر",
+      "text_ar": "أشكرك يا رب إلهي وإله آبائي.",
+      "text_coptic": "",
+      "text_en": "I thank You, O Lord my God and the God of my fathers."
+    },
+    {
+      "title_ar": "الساعة الثالثة",
+      "text_ar": "يا من في كل وقت وفي كل ساعة.",
+      "text_coptic": "",
+      "text_en": "O You who at every time and every hour."
+    }
+  ]
+}
